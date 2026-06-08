@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: jdt17.spring.dasar.config.challenge
+store:
+  name: "Indivara Mini Store"
+  city: "Jakarta"
+  currency: "IDR"
+  max-daily-order: 100
+  active: true
+server:
+  port: 8081
